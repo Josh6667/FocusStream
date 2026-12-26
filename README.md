@@ -3,7 +3,7 @@
 **Start or stop a Discord stream without leaving your game.** Share the focused application or a saved monitor with one Stream Deck button or a global keyboard shortcut.
 
 > [!WARNING]
-> **Public beta ? Unofficial Discord client modification.** FocusStream uses a custom Vencord build. [Discord's Terms of Service](https://discord.com/terms) prohibit unauthorized client modifications. Using this software may put your account at risk, including suspension or termination.
+> **Public beta. This is an unofficial Discord client modification.** FocusStream uses a custom Vencord build. [Discord's Terms of Service](https://discord.com/terms) prohibit unauthorized client modifications. Using this software may put your account at risk, including suspension or termination.
 >
 > **One press starts sharing without confirmation.** The screen shortcut shares the entire selected monitor, including notifications. Check the target and audio settings before use. If the indicator looks wrong, check Discord directly and use **Stop Streaming**.
 >
