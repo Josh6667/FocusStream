@@ -6,12 +6,11 @@
 
 ## How FocusStream started
 
-I created FocusStream entirely with AI, using OpenAI Codex and GitHub Copilot. FocusStream builds on the existing open-source Vencord project.
+**OpenAI Codex developed FocusStream** on top of the open-source Vencord project.
 
-It started with one button on my Stream Deck. I wanted to press one button while playing a game, share the window I was actually using and see when I was live. Discord's usual shortcut sometimes picked VS Code instead. Switching back to Discord to select the right window defeated the point of having a button.
+FocusStream began as a single Stream Deck button for sharing the game in focus. Discord's usual shortcut could pick VS Code instead, even while a game was in the foreground. FocusStream checks the active window, starts sharing it without opening a picker, and shows the live status on the key.
 
-I added a separate action for sharing a whole monitor, then added keyboard shortcuts so a friend could use the same setup without buying a Stream Deck. Both controls use the same Vencord plugin. You can bind a spare key like F15 to your game window and F16 to your monitor.
-
+A second action added whole-monitor sharing. Global keyboard shortcuts came next, bringing both actions to anyone with a keyboard. For example, you can bind F15 to the focused window and F16 to a saved monitor.
 
 | Action | Default shortcut | Stream Deck |
 | --- | --- | --- |
