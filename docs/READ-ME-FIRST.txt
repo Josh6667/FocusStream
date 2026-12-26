@@ -1,5 +1,22 @@
 FOCUS STREAM | Windows keyboard edition
 
+PUBLIC BETA - READ BEFORE INSTALLING
+
+FocusStream is an unofficial Discord client modification built on Vencord.
+Discord's Terms of Service prohibit unauthorized client modifications.
+Using it may risk account suspension or termination. Review the terms at
+https://discord.com/terms before deciding whether to install.
+
+A single press can start sharing without confirmation. Monitor sharing
+includes everything visible on that display, including notifications.
+Check audio settings and remove sensitive content before sharing. If in
+doubt, check Discord directly and use Stop Streaming. Programs running
+under your Windows account can also request stream toggles.
+
+Discord updates may break this build. Compatibility, fixes and ongoing
+support are not guaranteed. See UPDATES.txt for recovery and rollback.
+This project is independent of Discord, Elgato and the Vencord team.
+
 Ctrl + Alt + W   Share only the focused window.
 Ctrl + Alt + S   Share the entire monitor selected in FocusStream settings.
 While live, either shortcut stops your stream, including a manual share.
