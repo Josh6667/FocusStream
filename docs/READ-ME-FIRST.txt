@@ -1,0 +1,60 @@
+FOCUS STREAM | Windows keyboard edition
+
+Ctrl + Alt + W   Share only the focused window.
+Ctrl + Alt + S   Share the entire monitor selected in FocusStream settings.
+While live, either shortcut stops your stream, including a manual share.
+To switch sources, stop first and then press the other shortcut.
+
+INSTALL
+1. Use Windows 10 or 11 and the Discord desktop app. Install Node.js 24
+   from https://nodejs.org if needed. No Stream Deck or previous Vencord
+   installation is needed. This is a custom Discord client modification.
+   Only run builds you trust. Back up existing Vencord settings first.
+2. Extract the whole ZIP into a permanent local folder you own, such as
+   Documents\FocusStream-Windows. Keep the folder after installation.
+3. Quit Discord completely from its system tray icon.
+4. Open the extracted folder containing this file, dist and scripts.
+   In File Explorer's address bar type powershell and press Enter.
+   Paste this command, including the leading & sign, then press Enter.
+
+   & "C:\Program Files\nodejs\node.exe" .\scripts\runInstaller.mjs -- --install
+
+   If Node is installed elsewhere use its full node.exe path instead.
+   This downloads the Vencord installer from GitHub and points Discord
+   at this local build. Choose Discord Stable if asked. Check for Success!
+5. Launch Discord. Open User Settings > Vencord > Plugins, search for
+   FocusStream and turn it on. Restart Discord if prompted.
+6. Open the plugin gear. Choose separate shortcuts or disable either one.
+   Save and reopen settings. If a key says unavailable, try another.
+7. The screen shortcut stays disabled until you select a monitor and save.
+   It shares everything on that display, including notifications. Reselect
+   it after a layout change. Window mode never falls back to a screen.
+
+TEST
+Join a private voice channel. Focus a blank Notepad window. Press
+Ctrl + Alt + W once, check the Discord preview, then press again to stop.
+Before testing the screen key, move sensitive content off the monitor.
+Shortcuts are global while Discord and FocusStream are running. There is
+no picker or confirmation. Quality defaults to 720p/30 with audio.
+Higher settings, including 1440p, depend on your Discord account.
+If a stream does not stop, use Stop Streaming directly in Discord.
+
+TROUBLESHOOTING AND REMOVAL
+FocusKeys.exe and FocusBroker2.exe are Windows helpers started by Discord.
+Keep both in dist. Local programs running as your Windows user can also
+request stream toggles. If an update removes the plugin, quit Discord and
+rerun the command. Discord changes may require an updated build.
+Turn off FocusStream to disable shortcuts. To restore normal Discord use
+the Vencord installer at https://vencord.dev/download/ to uninstall before
+deleting or moving this folder.
+
+SINGLE KEYS AND UPDATES
+See UPDATES.txt for repair commands, version upgrades and rollback.
+For a single key choose F15 for the window and F16 for the monitor in
+FocusStream settings. Your keyboard or macro pad must send those keys.
+You can also select F1-F11, F13-F24, Pause, ScrollLock or Insert.
+Pick different keys. Global shortcuts may override their use in other apps.
+If Discord updates, keep this folder in place. If Vencord disappears,
+fully quit Discord and repeat step 4 from this same extracted folder.
+If FocusStream is present but fails after an update, a compatible new
+build may be needed. Reinstalling the same version cannot fix changed APIs.

@@ -1,0 +1,15 @@
+/Vencord/
+/release/
+/work/
+node_modules/
+*.exe
+*.zip
+*.streamDeckPlugin
+*.log
+.env*
+.vscode/
+.DS_Store
+Thumbs.db
+!downloads/*.zip
+!downloads/*.streamDeckPlugin
+*.tmp

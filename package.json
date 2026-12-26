@@ -1,0 +1,16 @@
+{
+  "name": "focusstream-windows",
+  "version": "0.2.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs test"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.10.8",
+    "@pnpm/exe.win32-x64": "12.29.0",
+    "ws": "8.23.4"
+  }
+}

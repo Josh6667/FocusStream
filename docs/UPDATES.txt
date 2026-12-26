@@ -1,0 +1,45 @@
+FOCUS STREAM | Updates and recovery for Windows
+
+AFTER DISCORD UPDATES
+Open Discord and check User Settings > Vencord > Plugins > FocusStream.
+This build tries to keep Vencord installed during Discord updates. If the
+plugin is there and the shortcuts work, no further action is needed.
+Keep the extracted folder in place. Discord loads files from it.
+
+IF VENCORD OR FOCUSSTREAM DISAPPEARS
+1. Fully quit Discord using its icon in the Windows system tray.
+2. Open the original extracted FocusStream-Windows folder. You should see
+   READ-ME-FIRST.txt, dist and scripts. If you lost the folder, extract the
+   complete ZIP again to a permanent local folder first.
+3. Type powershell in File Explorer's address bar and press Enter.
+4. Paste the following command, including the & sign, and press Enter.
+
+   & "C:\Program Files\nodejs\node.exe" .\scripts\runInstaller.mjs -- --install
+
+   If Node.js is installed elsewhere, use its full node.exe path. Internet
+   access is needed for the Vencord installer. Choose the Discord installation
+   you use, usually Stable. Look for Success! before reopening Discord.
+5. Reopen Discord and enable FocusStream under Vencord > Plugins if needed.
+   Open its settings and check both shortcuts, monitor, audio and quality.
+
+IF THE PLUGIN IS PRESENT BUT A SHORTCUT FAILS
+Check for an unavailable shortcut and pick another key if necessary.
+For screen sharing, select the monitor again after a display change.
+Fully quit Discord and reopen it. Test in a private voice channel with a
+blank Notepad window. Use Discord's Stop Streaming button if needed.
+If Discord's normal streaming works but FocusStream still fails, ask the
+person who sent this ZIP for a compatible build. Reinstalling the same
+files cannot repair changes to Discord's internal streaming functions.
+
+INSTALLING A NEW FOCUSSTREAM ZIP
+1. Note your shortcuts and monitor selection. Back up your Vencord settings.
+2. Quit Discord fully. Extract the new ZIP to a separate permanent folder.
+   Keep the old folder intact. Do not mix files from the two versions.
+3. Follow steps 3-5 above from the NEW folder to point Discord at that build.
+4. Test window sharing first. Before testing the screen shortcut, remove
+   sensitive content from the selected monitor. It shares the whole display.
+5. If the new build fails, quit Discord and repeat steps 3-5 from the OLD
+   folder to switch back. This does not downgrade Discord itself.
+
+The regular Vencord release does not include this custom plugin.
+For initial setup or removal, see READ-ME-FIRST.txt.

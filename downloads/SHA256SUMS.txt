@@ -1,0 +1,2 @@
+3e363bfcffab7b63e4ebbc57b041d5813ad6a8ddc857047eca187cf7b32a72a5  FocusStream-Windows.zip
+bd24c91fd9b21215931295e01fd768e1da3a29e075bce8019292c912f1d327c3  com.local.focusstream.streamDeckPlugin

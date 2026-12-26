@@ -1,0 +1,58 @@
+{
+  "UUID": "com.local.focusstream",
+  "Name": "Focus Stream",
+  "Version": "0.2.0.0",
+  "Author": "Focus Stream",
+  "Description": "Toggle a focused application or a separately configured screen in Discord.",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "CodePath": "plugin.js",
+  "Icon": "plugin",
+  "Category": "Focus Stream",
+  "CategoryIcon": "action",
+  "Actions": [
+    {
+      "UUID": "com.local.focusstream.toggle",
+      "Name": "Toggle Focus Stream",
+      "Icon": "action",
+      "Tooltip": "Share the foreground window or stop your Discord stream.",
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.focusstream.screen",
+      "Name": "Toggle Selected Screen",
+      "Icon": "screen",
+      "Tooltip": "Share the entire monitor selected in Discord FocusStream settings, or stop your stream.",
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "key",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ]
+}
