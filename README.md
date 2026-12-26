@@ -6,7 +6,7 @@
 
 ## How FocusStream started
 
-I created FocusStream entirely with AI, using OpenAI Codex and GitHub Copilot. I described what I wanted, tested it on my Windows setup and used the results to guide each change. FocusStream builds on the existing open-source Vencord project.
+I created FocusStream entirely with AI, using OpenAI Codex and GitHub Copilot. FocusStream builds on the existing open-source Vencord project.
 
 It started with one button on my Stream Deck. I wanted to press one button while playing a game, share the window I was actually using and see when I was live. Discord's usual shortcut sometimes picked VS Code instead. Switching back to Discord to select the right window defeated the point of having a button.
 
